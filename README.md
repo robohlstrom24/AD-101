@@ -105,6 +105,24 @@ See: [Troubleshooting Journal T-0008](https://github.com/robohlstrom24/troublesh
 
 </details>
 
+<details>
+ <summary> Automate network drive mapping to eliminate manual configuration </summary>
+
+ Implemented a Group Policy preference to automatically map a department network drive for Sales users, eliminating manual configuration and ensuring consistent access. 
+ 
+ ![Map Sales network drive 1](images/sales.drive_1.png)
+ ______________________________________________________
+ ![Map Sales network drive 1](images/sales.drive_2.png)
+ ______________________________________________________
+ ![Map Sales network drive 1](images/sales.drive_3.png)
+ ______________________________________________________
+ ![Map Sales network drive 1](images/sales.drive_4.png)
+ 
+</details>
+
+
+
+
 ## Tier-1 IT Support Tasks
 
 <details>
@@ -175,22 +193,6 @@ _________________________________________
  ![disable2](images/disable.account2.png)
  
 </details>
-
-<details>
- <summary> Automate network drive mapping to eliminate manual configuration </summary>
-
- Implemented a Group Policy preference to automatically map a department network drive for Sales users, eliminating manual configuration and ensuring consistent access. 
- 
- ![Map Sales network drive 1](images/sales.drive_1.png)
- ______________________________________________________
- ![Map Sales network drive 1](images/sales.drive_2.png)
- ______________________________________________________
- ![Map Sales network drive 1](images/sales.drive_3.png)
- ______________________________________________________
- ![Map Sales network drive 1](images/sales.drive_4.png)
- 
-</details>
-
 
 
 ## Future Enhancements
