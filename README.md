@@ -106,7 +106,7 @@ See: [Troubleshooting Journal T-0008](https://github.com/robohlstrom24/troublesh
 </details>
 
 <details>
- <summary> Automate network drive mapping to eliminate manual configuration </summary>
+ <summary> Automate network drive mapping </summary>
 
  Implemented a Group Policy preference to automatically map a department network drive for Sales users, eliminating manual configuration and ensuring consistent access. 
  
